@@ -6,6 +6,12 @@ buildscript {
         targetSdkVersion = 34
         ndkVersion = "27.1.12297006"
         kotlinVersion = "2.0.21"
+
+         // Override `react-native-text-recognition` defaults
+        TextRecognition_compileSdkVersion = 35
+        TextRecognition_buildToolsVersion = "35.0.0"
+        TextRecognition_minSdkVersion = 24
+        TextRecognition_targetSdkVersion = 34
     }
     repositories {
         google()
